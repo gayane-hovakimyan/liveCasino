@@ -1,0 +1,158 @@
+.streamingWrapper{
+  background: #000;
+  padding-bottom: 131px;
+  padding-top: 160px;
+}
+
+.streamingContainer{
+  max-width: 1720px;
+  margin: 0 auto;
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 68px;
+  padding: 0 128px;
+}
+
+.bottomSide{
+  position: absolute;
+  max-width: 1720px;
+  margin: 0 auto;
+  border-radius: 40px;
+  bottom: -131px;
+  left: 0;
+  right: 0;
+  aspect-ratio: 2.55;
+  background: rgb(25, 24, 24);
+
+}
+.pokerSideContainer{
+  display: flex;
+  flex-direction: column;
+  gap: 61px;
+  z-index: 1;
+}
+.imageContainer{
+  display: flex;
+  flex-direction: column;
+  gap: 27px;
+  position: relative;
+}
+
+.mainImage{
+  max-width: 648px;
+  aspect-ratio: 1.62;
+  border-radius: 24px;
+  overflow: hidden;
+  position: relative;
+  margin: 0 auto;
+}
+//.firstImage{
+//  max-width: 514px;
+//  width: 100%;
+//  aspect-ratio: 1.63;
+//  border-radius: 24px;
+//  position: absolute;
+//  z-index: 1;
+//  left: 67px;
+//  top: 109px;
+//  background-color:#FFFFFF0D;
+//
+//}
+.svgContainer{
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  right: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.gif2{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.liveStreams{
+  display: flex;
+  text-align: center;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 2px solid   rgba(153, 153, 153, 1);
+  margin: 0 auto;
+  width: fit-content;
+
+}
+
+
+.liveStreamBottomText{
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.rightBottomText{
+  max-width: 375px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+}
+
+.textWidthContainer{
+  max-width: 335px;
+}
+
+.leftBottomContainer{
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 26px 24px;
+  border-radius: 30px;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+}
+
+.leftBottomText{
+
+}
+
+.textMaxWidthContainer{
+  max-width: 121px;
+}
+
+.rightSideContainer{
+  display: flex;
+  flex-direction: column;
+  gap: 120px;
+  z-index: 1;
+
+}
+
+.liveStreamHeaderContainer{
+  position: relative;
+  display: flex;
+  flex-direction: column;
+
+}
+.liveStreamImageContainer{
+  width: 22px;
+  aspect-ratio: 1;
+  position: absolute;
+  top: 5px;
+  left: 62px;
+
+}
+
+.liveStreamHeaderTextContainer{
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+
+}

@@ -1,0 +1,38 @@
+.navbarWrapper {
+  background: #191919E5;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+
+.navbar {
+  max-width: 1720px;
+  padding: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+}
+
+.logoContainer {
+
+}
+
+.sectionContainer {
+  display: flex;
+  align-items: center;
+  gap: 24px
+}
+
+.rightSideContainer {
+ display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.languageContainer {
+  display: flex;
+  gap: 4px;
+}

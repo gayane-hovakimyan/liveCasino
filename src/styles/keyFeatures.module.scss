@@ -1,0 +1,179 @@
+.keyFeaturesWrapper{
+  //background-color: #FFFFFF;
+  padding-top: 120px;
+  background: linear-gradient(180deg, #FFFFFF 0%, rgba(255, 255, 255, 0) 100%),
+  url('/images/noise.png');
+
+  background-repeat: no-repeat;
+  background-position: bottom;
+  background-size: cover;
+}
+
+.keyFeaturesContainer{
+  max-width: 1326px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+.keyFeaturesTitleContainer{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.contextContainer{
+  max-width: 555px;
+  aspect-ratio: 5;
+  align-items: center;
+}
+
+.mainContainer{
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.firstLineContainer,
+.thirdLineContainer{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 24px;
+
+}
+
+
+.firstBoxContainer,
+.secondBoxContainer{
+  border-radius: 24px;
+  background: rgba(248, 248, 248, 1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 32px 0 32px 40px;
+}
+
+.secondBoxContainer {
+  background: #FFFFFF;
+  border: 1px solid rgba(229, 229, 229, 1);
+  padding-right: 40px;
+}
+
+.textContainer{
+  max-width: 225px;
+
+}
+
+.imageContainer{
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.imageCartContainer1 {
+  max-width: 144px;
+  width: 100%;
+  aspect-ratio: 1.2;
+  z-index: 1;
+}
+
+.imageCartContainer2 {
+  max-width: 63px;
+  width: 100%;
+  aspect-ratio: 0.6;
+  position: absolute;
+  top: 40px;
+  right: 15px;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.secondLineContainer{
+  display: grid;
+  grid-template-columns: 3fr 7fr;
+  gap: 24px;
+}
+
+.fourthBoxContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border-radius: 24px;
+  border: 2px solid rgba(244, 244, 244, 1);
+  padding: 0 40px 0 40px
+}
+
+.textContainer4, .textContainer6, .textContainer8{
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 344px;
+  width: 100%;
+}
+
+.fifthBoxContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  border-radius: 24px;
+  border: 2px solid rgba(244, 244, 244, 1);
+  padding: 12px 40px 0 40px;
+  background-color:  rgba(248, 248, 248, 1);
+
+}
+.textContainer5{
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 352px;
+  width: 100%;
+}
+
+.imageContainer5{
+  max-width: 596px;
+  aspect-ratio: 2;
+  width: 100%;
+  object-fit: cover;
+}
+.pokerGirlImage{
+  max-width: 620px;
+  aspect-ratio: 2;
+}
+
+.sixthBoxContainer,.eightBoxContainer{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: 24px;
+  border: 2px solid rgba(244, 244, 244, 1);
+  padding: 32px 40px 40px 40px;
+  background-color:  #FFFFFF;
+}
+
+.seventhBoxContainer{
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  text-align: center;
+  border-radius: 24px;
+  border: 2px solid rgba(244, 244, 244, 1);
+  background-image: url('/images/image25.png');
+  padding: 0 40px 40px 40px;
+  gap: 12px;
+  background-color: rgba(248, 248, 248, 1);
+}
+
+
+
+
+
+
+

@@ -1,0 +1,185 @@
+
+body {
+    margin: 0;
+
+}
+
+/*texts*/
+
+.text_11 {
+    font-weight: 500;
+    font-size: 11px;
+    line-height: 100%;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    color: rgba(153, 153, 153, 1);
+}
+
+.text_13{
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 16px;
+    letter-spacing: 0;
+    color: rgba(153, 153, 153, 1);
+}
+
+.text_14 {
+    font-weight: 500;
+    font-size: 14px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0;
+    color: #D3D3D3;
+}
+
+.text_16 {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: -0.16px;
+    /*text-align: center;*/
+    color: #FFFFFF;
+}
+
+.text_18 {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 32px;
+    letter-spacing: -0.32px;
+    color: rgba(153, 153, 153, 1);
+
+}
+
+.text-20 {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 42px;
+    letter-spacing: -0.32px;
+    color: #D3D3D3;
+}
+
+.text_22{
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 40px;
+    letter-spacing: 0;
+    text-transform: capitalize;
+    color: rgba(255, 255, 255, 1);
+
+}
+
+.text_26 {
+    font-weight: 700;
+    font-size: 26px;
+    line-height: 29px;
+    letter-spacing: 0;
+    color: #FFFFFF;
+}
+
+.text_30 {
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 38px;
+    letter-spacing: -0.16px;
+    color: rgba(255, 255, 255, 1);
+}
+
+.text_40 {
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 48px;
+    letter-spacing: -0.16px;
+    color: rgba(0, 0, 0, 1);
+}
+
+
+.text_92 {
+    font-weight: 700;
+    font-size: 92px;
+    line-height: 88px;
+    letter-spacing: -0.48px;
+    color: #FFFFFF;
+
+}
+
+.text_216 {
+    font-weight: 900;
+    font-size: 216px;
+    line-height: 204.51px;
+    letter-spacing: 0;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+/*colors*/
+.color_grey {
+    color: rgba(153, 153, 153, 1);
+
+}
+
+.color_black {
+    color: rgba(0, 0, 0, 1);
+}
+
+.color_black_53{
+    color: rgba(52, 52, 52, 1);
+
+}
+
+.color_grey_gradient {
+    background: linear-gradient(
+            180deg,
+            #A8A4A4 11.71%,
+            rgba(153, 153, 153, 0) 119.76%
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+/*gradient*/
+
+.gradient_1 {
+    background: linear-gradient(267.75deg, #C10727 16.34%, #FEBD71 71.39%, #FFFFFF 93.03%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.liner_gradient2 {
+    background: linear-gradient(259.33deg, #00B3DA 6.54%, #F3AE46 65.38%, #FFFFFF 85.54%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+}
+
+
+/*buttons*/
+.btnPrime {
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 10px 16px;
+    border-radius: 104px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+.btnLarge {
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 16px;
+    letter-spacing: 0;
+    text-transform: uppercase;
+    color: rgba(25, 25, 25, 1);
+    background: rgba(255, 255, 255, 1);
+    box-shadow: 0 1px 4px rgba(255, 255, 255, 0.3);
+    padding: 24px 40px;
+    border-radius: 112px;
+}
+

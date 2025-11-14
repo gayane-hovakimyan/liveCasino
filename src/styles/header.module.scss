@@ -1,0 +1,82 @@
+.headerWrapper {
+  background: #000;
+  padding-top: 84px;
+}
+
+.headerContainer {
+  max-width: 1720px;
+  padding: 24px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.imagesContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-top: 136px;
+  position: relative;
+}
+
+.arrowContainer {
+  background: rgba(255, 255, 255, 0.1);
+  width: 56px;
+  height: 56px;
+  border-radius: 112px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gifContainer {
+  max-width: 1007px;
+  width: 100%;
+  aspect-ratio: 1.62;
+  border-radius: 40px;
+  overflow: hidden;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.imageContainer {
+  max-width: 45px;
+  width: 100%;
+  aspect-ratio: 0.22;
+}
+
+.textContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 34px;
+  transform: translateX(-50%);
+  left: 50%;
+}
+
+.playContainer {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.bottomTextContainer {
+  margin: 0 auto;
+  max-width: 584px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+}

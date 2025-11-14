@@ -1,0 +1,93 @@
+.interiorWrapper{
+  background-color: #000000;
+  padding-top: 178px;
+  background: linear-gradient(to bottom, #000 80%, #ffffff 20%);
+
+}
+
+.interiorContainer{
+  max-width: 1249px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.absoluteImageContainer{
+  position: relative;
+  padding-bottom: 415px;
+}
+
+.headerContainer{
+  display: flex;
+  justify-content: space-between;
+  padding: 0 157px 0 98px;
+}
+
+.interiorHeaderContainer{
+  align-items: flex-start;
+}
+
+.imageContainer{
+  max-width: 553px;
+  aspect-ratio: 1.5;
+  object-fit: cover;
+
+}
+
+.interiorImage{
+  width: 100%;
+  height: 100%;
+}
+
+.middleContextContainer{
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  position: absolute;
+  top: 175px;
+  right: 0;
+  left: 0;
+
+}
+
+.textContainer{
+  display: flex;
+  flex-direction: row;
+  gap: 41px;
+
+}
+
+.bottomSideContainer{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  padding-right: 33px;
+  gap: 115px;
+
+}
+
+.leftSideContainer{
+  display: flex;
+  flex-direction: column;
+  gap: 84px;
+}
+
+
+.interiorImage3{
+  max-width: 750px;
+  aspect-ratio: 1.5;
+  object-fit: cover;
+}
+
+.textContainer3{
+  max-width: 504px;
+}
+
+.rightSideBottom{
+  display: flex;
+  flex-direction: column;
+  gap: 92px;
+}
+
+.textContainer4{
+  max-width: 296px;
+}
